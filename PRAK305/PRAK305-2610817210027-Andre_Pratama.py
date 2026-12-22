@@ -1,4 +1,4 @@
-Seconds = int(input(" "))
+Seconds = int(input())
 
 day = Seconds // 86400
 leftOver = Seconds % 86400

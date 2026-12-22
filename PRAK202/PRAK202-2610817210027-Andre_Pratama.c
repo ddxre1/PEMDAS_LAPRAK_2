@@ -8,7 +8,7 @@ int main() {
     printf("Masukkan Nilai Kedua     : ");
     scanf("%f", &secondNum);
 
-    printf("Hasil dari penjumlahan nilai pertama \"%.2f\" dan nilai kedua \"%.2f\" adalah \"%.2f\"", firstNum, secondNum, firstNum + secondNum);
+    printf("Hasil dari penjumlahan nilai pertama \"%g\" dan nilai kedua \"%g\" adalah \"%.2f\"", firstNum, secondNum, firstNum + secondNum);
 
     return 0;
 }

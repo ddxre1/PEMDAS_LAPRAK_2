@@ -12,10 +12,10 @@ int main() {
     if (N < 10 && N > 0) {
         printf("Satuan");
         } 
-    else if (N < 20 && N > 10) {
+    else if (N < 20 && N >= 10) {
         printf("Belasan");
         } 
-    else if (N < 100 && N > 20) {
+    else if (N < 100 && N >= 20) {
         printf("Puluhan");
         }
     else if (N == 0) {

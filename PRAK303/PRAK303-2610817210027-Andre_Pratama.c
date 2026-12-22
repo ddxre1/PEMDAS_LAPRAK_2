@@ -5,10 +5,10 @@ int main() {
     scanf("%d", &N);
 
     if (N > 0) {
-        printf("Positif");
+        printf("positif");
     } else if (N < 0) {
-        printf("Negatif");
+        printf("negatif");
     } else {
-        printf("Nol");
+        printf("nol");
     }
 }

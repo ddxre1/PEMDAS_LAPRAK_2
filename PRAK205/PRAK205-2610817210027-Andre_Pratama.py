@@ -1,6 +1,3 @@
-# Buatlah sebuah program yang digunakan untuk menghitung alas, tinggi keliling dan luas
-# segitiga pythagoras, Jika yang diketahui hanya A dan B.
-# Note : Input pertama dan kedua adalah A dan B. 
 
 n = input().split()
 

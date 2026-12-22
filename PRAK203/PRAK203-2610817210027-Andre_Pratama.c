@@ -1,5 +1,3 @@
-// Buatlah program yang dapat menghitung dan menghasilkan output langsung menampilkan 
-//berupa hasil dari a dikurang b dikali dengan i dibagi j dikurang dengan x ditambah y adalah .
 
 #include <stdio.h>
 

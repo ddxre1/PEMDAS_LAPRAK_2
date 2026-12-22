@@ -1,28 +1,29 @@
+
 #include <stdio.h>
 
 int main() {
-    char name[100];
-    char studentID[100];
-    char classParallel[1];
+    char name[50];
+    char studentID[14];
+    char classParallel[2];
     char birthplaceAndBirthDate[100];
     char address[100];
     char hobby[100];
-    char phoneNumber[15];
+    char phoneNumber[16];
 
     printf("Nama                    : ");
-    scanf(" %99[^\n]", name);
+    scanf(" %49[^\n]", name);
     printf("NIM                     : ");
-    scanf(" %99[^\n]", studentID);
+    scanf("%13s", studentID);
     printf("Kelas Paralel           : ");
-    scanf("%s", classParallel);
+    scanf("%1s", classParallel);
     printf("Tempat/Tanggal Lahir    : ");
     scanf(" %99[^\n]", birthplaceAndBirthDate);
     printf("Alamat                  : ");
-    scanf(" %49[^\n]", address);
+    scanf(" %99[^\n]", address);
     printf("Hobby                   : ");
     scanf(" %99[^\n]", hobby);
     printf("No. HP                  : ");
-    scanf("%s", phoneNumber);
+    scanf("%15s", phoneNumber);
 
     printf("\nNama                    : %s\n", name);
     printf("NIM                     : %s\n", studentID);

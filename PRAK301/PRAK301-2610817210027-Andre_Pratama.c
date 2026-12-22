@@ -7,11 +7,9 @@ int main() {
     scanf("%d", &b);
 
     if (a > b) {
-        printf("%d ", b);
-        printf("%d ", a);
+        printf("%d %d\n", b, a);
     } else {
-        printf("%d ", a);
-        printf("%d ", b);
+        printf("%d %d\n", a, b);
     }
     return 0;
 }

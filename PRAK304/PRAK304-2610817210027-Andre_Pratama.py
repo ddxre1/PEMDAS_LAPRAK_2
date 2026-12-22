@@ -1,12 +1,12 @@
 N = int(input(""))
 
-if N > 99:
+if N < 0 or N > 99:
     print("Anda Menginput Melebihi Limit Bilangan")
 elif N == 0:
     print("Nol")
 elif N < 10:
-    print("satuan")
+    print("Satuan")
 elif N < 20:
-    print("belasan")
+    print("Belasan")
 else:
-    print("puluhan")
+    print("Puluhan")

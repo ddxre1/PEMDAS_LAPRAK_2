@@ -3,7 +3,6 @@
 int main() {
     int seconds, day, hour, minute;
 
-    printf(" ");
     scanf("%d", &seconds);
 
     day = seconds / 86400;

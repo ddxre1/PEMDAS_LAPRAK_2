@@ -6,7 +6,7 @@ address                 = input("Alamat: ")
 hobby                   = input("Hobby: ")
 phoneNumber             = input("No. HP: ")
 
-print("\nNama                       : " + name)
+print("\nNama                         : " + name)
 print("NIM                          : " + studentID)
 print("Kelas Paralel                : " + classParallel)
 print("Tempat/Tanggal Lahir         : " + birthplaceAndBirthDate)
